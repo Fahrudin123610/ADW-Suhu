@@ -3,8 +3,8 @@
 
 Proyek akhir mata kuliah Analisis Deret Waktu, Program Studi Sains Data, UPN "Veteran" Jawa Timur.
 
-Nama: [NAMA LENGKAP]
-NPM: [NPM]
+Nama: [Fahrudin ali akbar]
+NPM: [24083010087]
 
 ## Tujuan
 Membandingkan SARIMA dan Support Vector Regression (SVR) dalam meramalkan suhu udara rata-rata bulanan Kota Surabaya. Naif musiman dipakai sebagai tolok ukur dasar.
